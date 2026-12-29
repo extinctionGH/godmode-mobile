@@ -6555,6 +6555,8 @@
   "8108b43f25cfe8f1": "Modelos personalizados sempre aparecem no seletor",
   "4072ed310308636f": ["Digite o código ", { "i": 1, "v": "v" }, " na página de login."],
   "b10ae6065e6c2f3f": "Indisponível nesta plataforma",
+  "531b8ff0efb502b3": "Área de trabalho indisponível",
+  "f0f16ef5b79d1d83": "Confira se o GodMode Remote está instalado e ativado e tente novamente.",
   "2c4a1f91841daf05": "Uma thread, mesma conversa",
   "f6073c3a3b8a7b7a": "Uma thread, sessão nova",
   "767c5d67fe1a1da5": [["label"], ", ", ["value"]],

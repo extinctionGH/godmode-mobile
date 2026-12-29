@@ -6745,6 +6745,8 @@
   "8108b43f25cfe8f1": "Benutzerdefinierte Modelle werden immer in der Auswahl angezeigt",
   "4072ed310308636f": ["Gib den Code ", { "i": 1, "v": "v" }, " auf der Anmeldeseite ein."],
   "b10ae6065e6c2f3f": "Auf dieser Plattform nicht verfügbar",
+  "531b8ff0efb502b3": "Desktop nicht verfügbar",
+  "f0f16ef5b79d1d83": "Prüfe, ob GodMode Remote installiert und aktiviert ist, und versuche es erneut.",
   "2c4a1f91841daf05": "Ein Thread, gleiche Unterhaltung",
   "f6073c3a3b8a7b7a": "Ein Thread, neue Sitzung",
   "767c5d67fe1a1da5": [["label"], ", ", ["value"]],

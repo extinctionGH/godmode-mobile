@@ -6109,6 +6109,8 @@
   "8108b43f25cfe8f1": "Custom models are always shown in the picker",
   "4072ed310308636f": ["Enter code ", { "i": 1, "v": "v" }, " on the sign-in page."],
   "b10ae6065e6c2f3f": "Unavailable on this platform",
+  "531b8ff0efb502b3": "Desktop unavailable",
+  "f0f16ef5b79d1d83": "Check that GodMode Remote is installed and enabled, then try again.",
   "2c4a1f91841daf05": "One thread, same conversation",
   "f6073c3a3b8a7b7a": "One thread, fresh session",
   "767c5d67fe1a1da5": [["label"], ", ", ["value"]],

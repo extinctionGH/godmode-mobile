@@ -6361,6 +6361,8 @@
   "8108b43f25cfe8f1": "Anpassade modeller visas alltid i väljaren",
   "4072ed310308636f": ["Ange koden ", { "i": 1, "v": "v" }, " på inloggningssidan."],
   "b10ae6065e6c2f3f": "Inte tillgängligt på den här plattformen",
+  "531b8ff0efb502b3": "Skrivbordet är inte tillgängligt",
+  "f0f16ef5b79d1d83": "Kontrollera att GodMode Remote är installerat och aktiverat och försök igen.",
   "2c4a1f91841daf05": "En tråd, samma konversation",
   "f6073c3a3b8a7b7a": "En tråd, ny session",
   "767c5d67fe1a1da5": [["label"], ", ", ["value"]],

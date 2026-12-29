@@ -6591,6 +6591,8 @@
   "8108b43f25cfe8f1": "Los modelos personalizados siempre se muestran en el selector",
   "4072ed310308636f": ["Introduce el código ", { "i": 1, "v": "v" }, " en la página de inicio de sesión."],
   "b10ae6065e6c2f3f": "No disponible en esta plataforma",
+  "531b8ff0efb502b3": "Escritorio no disponible",
+  "f0f16ef5b79d1d83": "Comprueba que GodMode Remote esté instalado y habilitado e inténtalo de nuevo.",
   "2c4a1f91841daf05": "Un solo hilo, misma conversación",
   "f6073c3a3b8a7b7a": "Un solo hilo, sesión nueva",
   "767c5d67fe1a1da5": [["label"], ", ", ["value"]],

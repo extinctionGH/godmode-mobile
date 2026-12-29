@@ -7061,6 +7061,8 @@
   "8108b43f25cfe8f1": "Modele niestandardowe są zawsze pokazywane w selektorze",
   "4072ed310308636f": ["Wpisz kod ", { "i": 1, "v": "v" }, " na stronie logowania."],
   "b10ae6065e6c2f3f": "Niedostępne na tej platformie",
+  "531b8ff0efb502b3": "Pulpit niedostępny",
+  "f0f16ef5b79d1d83": "Sprawdź, czy aplikacja GodMode Remote jest zainstalowana i włączona, a następnie spróbuj ponownie.",
   "2c4a1f91841daf05": "Jeden wątek, ta sama rozmowa",
   "f6073c3a3b8a7b7a": "Jeden wątek, świeża sesja",
   "767c5d67fe1a1da5": [["label"], ", ", ["value"]],
