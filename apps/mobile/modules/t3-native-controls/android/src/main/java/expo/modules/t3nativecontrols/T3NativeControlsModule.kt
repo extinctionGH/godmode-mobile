@@ -32,6 +32,17 @@ class T3NativeControlsModule : Module() {
   override fun definition() = ModuleDefinition {
     Name("T3NativeControls")
 
+    // Open only the public launcher. Pairing and input grants stay in the companion.
+    AsyncFunction("openGodModeDesktop") {
+      val activity = appContext.currentActivity ?: error("The app is not active.")
+      val launch = Intent(Intent.ACTION_MAIN).apply {
+        addCategory(Intent.CATEGORY_LAUNCHER)
+        setClassName("dev.godmode.remote", "dev.godmode.remote.MainActivity")
+        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_RESET_TASK_IF_NEEDED)
+      }
+      activity.startActivity(launch)
+    }.runOnQueue(Queues.MAIN)
+
     AsyncFunction("setApplicationNightMode", ::setApplicationNightMode)
 
     AsyncFunction("setNavigationBarStyle", ::setNavigationBarStyle).runOnQueue(Queues.MAIN)

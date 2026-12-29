@@ -17,7 +17,8 @@ import { EmptyState } from "../../components/ui/EmptyState";
 import { useAuth, useUser } from "@clerk/expo";
 import { useNavigationState } from "@react-navigation/native";
 import { use, type ComponentProps } from "react";
-import { Platform, View } from "react-native";
+import { requireNativeModule } from "expo";
+import { Alert, Platform, View } from "react-native";
 import { useNativeColumnLayoutMetrics } from "../../native/native-layout-metrics";
 import { deriveProjectGroupLabel } from "@t3tools/client-runtime/state/project-grouping";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -194,8 +195,31 @@ function SettingsList(props: { readonly connections: readonly SettingsListRow[] 
   const query = useWorkspaceTabsSelector((state) => state.tabs.settings.query) ?? "";
   const overflowRows = useOverflowRows();
   const indexSections = useSettingsIndexSections();
+  const connections: SettingsListRow[] = [...props.connections];
+  if (Platform.OS === "android") {
+    connections.unshift({
+      id: "godmode-desktop",
+      icon: "desktopcomputer",
+      label: gt`Desktop`,
+      value: "GodMode Remote",
+      valuePosition: "trailing",
+      onPress: async () => {
+        try {
+          const controls = requireNativeModule<{ openGodModeDesktop(): Promise<void> }>(
+            "T3NativeControls",
+          );
+          await controls.openGodModeDesktop();
+        } catch {
+          Alert.alert(
+            gt`Desktop unavailable`,
+            gt`Check that GodMode Remote is installed and enabled, then try again.`,
+          );
+        }
+      },
+    });
+  }
   const sections = filterSettingsSections(
-    [{ rows: overflowRows }, { title: gt`Connections`, rows: props.connections }, ...indexSections],
+    [{ rows: overflowRows }, { title: gt`Connections`, rows: connections }, ...indexSections],
     query,
     m,
   );
